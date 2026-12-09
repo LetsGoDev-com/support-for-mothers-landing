@@ -1,0 +1,31 @@
+:root {
+  --bg: #faf7f5;
+  --surface: #ffffff;
+  --surface-2: #eee7e3;
+  --text-primary: #403848;
+  --text-secondary: #716a76;
+  --text-tertiary: #716a76;
+  --accent: #786287;
+  --accent-2: #9e4f4b;
+  --radius-card: 24px;
+  --radius-button: 32px;
+  --font-display: var(--font-lora), Georgia, serif;
+  --font-body: var(--font-dm), "Segoe UI", sans-serif;
+  --shadow-1: 0 1px 2px rgb(64 56 72 / 0.06);
+  --shadow-2: 0 12px 32px -12px rgb(64 56 72 / 0.16);
+  --chip-bg: color-mix(in oklab, var(--accent) 10%, transparent);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}

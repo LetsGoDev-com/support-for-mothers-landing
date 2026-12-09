@@ -1,0 +1,40 @@
+.legal {
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+.legal-inner {
+  margin: 0 auto;
+  max-width: 720px;
+  padding: 48px 20px 80px;
+}
+
+.legal h1 {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.legal h2 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 400;
+  margin-top: 28px;
+}
+
+.legal p,
+.legal li {
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.55;
+  margin-top: 12px;
+}
+
+.legal a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
